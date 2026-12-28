@@ -1,0 +1,22 @@
+KEY FINDINGS:
+
+1. SKILL DEMAND:
+   - Top 3 skills: Machine Learning, Data Analysis, Python
+   - Meaning for job seekers: To job seekers it suggest that candidates targeting data/analytics roles should pay attention to Python, data analysis and machine-learning-related skills.
+
+2. GEOGRAPHIC TRENDS:
+   - Bangalore leads with 24% of jobs
+   - Why this matters: Bangalore has the largest concentration of listings in this dataset, indicating that it is a major location for the analyzed data/analytics opportunities.
+
+3. EXPERIENCE LEVELS:
+   - Majority of roles are Mid Level(3-5 years), representing 50.51%
+   - Implication: The dataset is heavily concentrated in roles asking for some prior experience, while purely fresher-level roles form a much smaller share (6.73%).
+
+4. FRESHER OPPORTUNITIES:
+   - 219 fresher-friendly roles out of 3,255
+   - Best cities for freshers: Bangalore, Gurgaon, Pune
+
+5. ROLE BREAKDOWN:
+   - Data Scientist dominates with 2177 roles
+   - Data Analyst roles: 871
+   - Implication: The analyzed dataset is strongly concentrated in Data Scientist positions, followed by Data Analyst roles, while Data Engineer, ML Engineer and Business Analyst listings are considerably smaller.

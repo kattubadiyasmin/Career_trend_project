@@ -1,0 +1,31 @@
+CAREERTREND AI - DATASET URLS
+
+[O*NET]
+https://www.onetcenter.org/database.html
+
+[ESCO]
+https://esco.ec.europa.eu/en/use-esco/download
+
+[GITHUB - JOB MARKET]
+https://github.com/ajacs10/WORKEANLY
+https://github.com/josephadcosta/skill-gap-intelligence-system
+https://github.com/Musawir456/ai-and-data-science-job-market-dataset-2020-2026
+https://www.kaggle.com/datasets/arshkon/linkedin-job-postings
+https://github.com/jobspiq/jobspiq-public
+
+[HUGGING FACE - JOB POSTINGS]
+https://huggingface.co/datasets/lukebarousse/data_jobs
+
+[RESUME DATASETS]
+https://huggingface.co/datasets/opensporks/resumes
+https://github.com/NataliaVanetik/vacancy-resume-matching-dataset
+https://huggingface.co/datasets/Aasqi/recruitment-dataset-candidate-profiles-english
+https://huggingface.co/datasets/cnamuangtoun/resume-job-description-fit
+
+[LEARNING RESOURCES]
+https://github.com/EbookFoundation/free-programming-books
+https://github.com/freeCodeCamp/freeCodeCamp
+https://docs.python.org/3/tutorial/
+https://scikit-learn.org/stable/user_guide.html
+https://www.tensorflow.org/tutorials
+https://www.kaggle.com/learn

@@ -1,0 +1,43 @@
+# Python temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and private configuration
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sensitive resume data
+**/Resume.csv
+
+# Large datasets - upload separately after review
+**/careertrend_master_dataset.csv
+**/careertrend_master_dataset.xlsx
+**/careertrend_master_dataset_v1.xlsx
+**/postings.csv
+**/data_jobs.csv
+# Additional large datasets and third-party archives
+**/jobs_subset.csv
+**/company.parquet
+**/occupationSkillRelations_en.csv
+**/*.zip
+
+# Generated master datasets
+output/
+/input datasets/Essential Skills.xlsx
+/input datasets/Knowledge.xlsx
+/input datasets/Related Occupations.xlsx
+/input datasets/Software Skills.xlsx
+/input datasets/Transferable Skills.xlsx
